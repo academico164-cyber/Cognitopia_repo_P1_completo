@@ -48,7 +48,7 @@ Cada misión del proyecto tiene la franja **"Learn more with the explorers"** co
 
 **Math · Number Nest.**
 - Fase "Launch" cambiada por "Problem question and SDGs" y semanas 1–3 por 2–3 (la semana 1 es inducción).
-- La página general y la presentación tenían el proyecto viejo (luz y sonido, barrera de sombra o sonido, modelo de hábitat). Ahora muestran la ruta, los productos y la feria de la ficha: triorama, Job flyer virtual, instructivo, encuesta con gráfico, presentación en Canva y propuesta de cuidado.
+- La página general y la presentación tenían el proyecto viejo (luz y sonido, barrera de sombra o sonido, modelo de hábitat). Ahora muestran la ruta, los productos y la feria de la ficha: triorama, Job flyer individual hecho a mano, instructivo, encuesta con gráfico, presentación en Canva y propuesta de cuidado.
 - Los recuadros "Go to the project" y "Explore with my friends" de las 5 estaciones apuntaban a actividades viejas (Fair test, Shadow Hollow, Echo Canyon, Quiet Grove). Ahora enlazan las misiones actuales y las estaciones de Tinea y Rowan de las mismas semanas.
 - Roles del equipo: Reporter, Recorder, Timekeeper, Coordinator.
 - Chance Creek (semanas 8–10) y Graph Grove (semanas 11–12) conservan sus semanas, como están en el AVA. Se indica que se usan como herramienta en las semanas 6 y 7 (misiones 11 y 12).
@@ -58,6 +58,13 @@ Cada misión del proyecto tiene la franja **"Learn more with the explorers"** co
 **ESL · Wordwind Peaks.** Las 6 celdas del plan semanal que no coincidían con la ficha (semanas 2, 3 y 6) ahora tienen el texto de la ficha. Los roles se mantienen como los cambió el proyecto.
 
 **Cognitopia.** Se actualizó la lista completa de páginas: 5 estaciones de Science, 6 de ESL, la presentación y los recursos flexibles de Math, y las 6 fases. Las fases y semanas abren directamente la página de cada fase. También se actualizaron los pasos de Tinea y Rowan con las estaciones nuevas, los tableros de la biblioteca (6) y del ESL Hall (7), el Tech Lab (investigación en la misión 10 y Canva en la misión 16) y el seguimiento del progreso de cada área.
+
+## Cambios del 3 de diciembre de 2026
+
+- **Job flyer físico e individual** (misión 14): cada estudiante lo hace a mano, en papel, y el equipo los pega en la bitácora. El ejemplo ahora es el flyer de Rowan (Park Ranger, de Writer's Roost). En Technology, la semana 9 pasa a ser fotografiar los flyers para la presentación en Canva, con créditos.
+- **Misión 16:** imágenes del guion de Rowan (las 6 partes y el ejemplo Job Fair).
+- **Fase 5:** pregunta guía con "present" en lugar de "convince", descripción con los productos (como en la fase 4), "What we do" con bitácora, triorama, flyers y Canva, y el guion de Rowan en la misión 17.
+- **Fase 6:** una sola autoevaluación (misión 20, parte 2) con columnas Not yet, A little, Well y Very well, caritas para escoger y botón para imprimirla en una hoja. Incluye los temas de ESL (jobs and professions, presente simple, frequency adverbs, modal verbs, linking words) y los de Math, Science, Technology y equipo. La misión 21 ya no repite la autoevaluación: usa esas mismas respuestas para mostrar fortalezas y metas.
 
 ## Publicar en GitHub Pages
 
